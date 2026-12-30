@@ -53,7 +53,7 @@ The <a href="https://www.w3.org/TR/mediacapture-streams/#privacy-and-security-co
 [[GETUSERMEDIA]] apply to this extension specification.
 
 Moreover, implementors should take care to prevent additional leakage of privacy-sensitive data from captured images.
-For instance, embedding the user’s location in the metadata of the digitzed image (e.g. EXIF) might transmit more private data than the user is expecting.
+For instance, embedding the user’s location in the metadata of the digitized image (e.g. EXIF) might transmit more private data than the user is expecting.
 
 # Image Capture API # {#imagecaptureapi}
 
